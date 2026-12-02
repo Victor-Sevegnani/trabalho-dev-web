@@ -4,7 +4,7 @@
 **Curso:** Sistemas de Informação  
 **Disciplina:** Programação Web I — Estudo Dirigido  
 **Professor:** Sandro Alencar Fernandes  
-**Equipe:** *(Preencher com os nomes dos integrantes)*  
+**Equipe:** Matheus Cordeiro, Thiago Eduardo Mallmann e Victor Joaquim Sevegnani  
 
 ---
 
